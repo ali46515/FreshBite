@@ -91,16 +91,3 @@ There are no automated tests in this demo project. Adding unit tests with Jest/R
 ## Contribution
 
 Contributions are welcome. Please open issues or PRs. Keep changes small and focused. Follow the existing code style (Prettier / ESLint configs).
-
-## License
-
-This demo project doesn't include a license file. Add one (for example, MIT) if you plan to publish it publicly.
-
----
-
-If you'd like, I can also:
-- Add a short `CONTRIBUTING.md` or `LICENSE` file (e.g., MIT)
-- Add a one-line repository description optimized for GitHub's repo summary field (shorter than the above sentence)
-- Generate a few screenshots and a badges section for the README
-
-Tell me which of the extras you'd like next.
